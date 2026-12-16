@@ -84,4 +84,5 @@ Terminal captures of the real runs in this repository.
 
 ## Partners
 
-_To add: the names of both partners._ The homework is done in pairs and the commit history is checked, so each partner should make their own commits.
+- Tom Rubin
+- Tamar Gucheck
