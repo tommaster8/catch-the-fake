@@ -64,7 +64,23 @@ Compare the output with the contents of `agent-b/inbox/r1-a.hash.txt`.
 
 ## Screenshots
 
-_To add: a `run_game.py` run in the terminal, `scoreboard.csv` open, and a manual hash check._
+Terminal captures of the real runs in this repository.
+
+**Game run** — `run_game.py` output for turns r1-b … r3-b (`game.log`). In r3-a the detector was asked again three times because its correction repeated its claim:
+
+![Game run](screenshots/1-game-run.png)
+
+**Scoreboard** — one row per turn; every hash verified:
+
+![Scoreboard](screenshots/2-scoreboard.png)
+
+**Manual fingerprint check** — the hash agent-a committed before the text, the hash of the key agent-b received, and the hash of agent-a's own key file are identical, so the key did not change:
+
+![Hash check](screenshots/3-hash-check.png)
+
+**Scorer self-test** — note the known weakness: the wrong correction "Madrid" (truth: Paris) gets cosine 0.929 and counts as caught (see [debate.md](debate.md)):
+
+![Scorer self-test](screenshots/4-scorer-selftest.png)
 
 ## Partners
 
