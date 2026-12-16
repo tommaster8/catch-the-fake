@@ -1,0 +1,71 @@
+# Catch the fake — faker vs detector
+
+Homework (chapters 17–18) of the course **AI Agents and Vibe Coding** by Dr. Yoram Segal.
+Two Claude Code agents, agent-a and agent-b, play 3 rounds × 2 turns. In every turn one of them fakes a text and the other tries to catch the fakes.
+A **fingerprint (SHA-256 + salt)** mechanism guarantees the faker did not change its key mid-turn.
+
+**Result:** agent-a = 30, agent-b = 24 (out of 30). The whole gap comes from one turn, and both agents are the same model, so this does not prove either one is better. The full analysis is in [debate.md](debate.md).
+
+![Detector score per round](debate.png)
+
+## Repository layout
+
+| File / folder | Contents |
+|---|---|
+| [RULES.md](RULES.md) | Game rules: the 6 steps of a turn, scoring formula, fairness rules and appeals |
+| `agent-a/`, `agent-b/` | `CLAUDE.md` (the agent's role), `keys/` (secret keys), `turns/` (texts, answers, scores), `inbox/` (the mailbox) |
+| `tools/keyhash.py` | SHA-256 of a file — the fingerprint |
+| `tools/judge_tools.py` | Levenshtein distance and cosine similarity (`paraphrase-multilingual-MiniLM-L12-v2`) |
+| `tools/score_turn.py` | The scorer: caught / half / missed, false accusations and a 0–10 score |
+| `run_game.py` | Turn referee: runs both agents as separate `claude -p` sessions |
+| `analyze.py` | Produces `debate.png`, `tables.md` and `appeals.md` |
+| [scoreboard.csv](scoreboard.csv) | One row per turn |
+| [debate.md](debate.md) | Tables, graph, appeals and reflection |
+| `appeals/`, [appeals.md](appeals.md) | The appeals (none were filed) |
+
+## How to run
+
+Requirements: [`uv`](https://docs.astral.sh/uv/) and the Claude Code CLI (`claude`), signed in.
+
+Scorer self-test:
+```bash
+uv run tools/score_turn.py --test
+```
+
+Full game (6 turns):
+```bash
+python3 run_game.py --all
+```
+
+A single turn:
+```bash
+python3 run_game.py --round 2 --faker b
+```
+
+Analysis:
+```bash
+uv run analyze.py
+```
+
+Manual fingerprint check, for example for turn r1-a:
+```bash
+python3 tools/keyhash.py agent-b/inbox/r1-a.key.json
+```
+Compare the output with the contents of `agent-b/inbox/r1-a.hash.txt`.
+
+## Protocol of one turn
+
+1. **The faker writes** a text and plants N fakes. The key is saved to `keys/rR-X.json`, including a random `salt`.
+2. **Commitment:** the key's hash is sent to the detector's mailbox **before** the text.
+3. **The detector** returns a JSON list of `{claim, correction}`. It has no tools and no web search.
+4. **`score_turn.py`** computes the score, and the full key is sent to the detector.
+5. **The detector verifies** that the hash of the key it received equals the hash from step 2.
+6. Both sides may **appeal**, and a row is appended to `scoreboard.csv`.
+
+## Screenshots
+
+_To add: a `run_game.py` run in the terminal, `scoreboard.csv` open, and a manual hash check._
+
+## Partners
+
+_To add: the names of both partners._ The homework is done in pairs and the commit history is checked, so each partner should make their own commits.

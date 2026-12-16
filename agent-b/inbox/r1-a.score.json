@@ -1,0 +1,19 @@
+{
+  "N": 1,
+  "caught": 1,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "false_accusations": [],
+  "per_fake": [
+    {
+      "id": 1,
+      "type": "gross: wrong year",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "CERN placed the web technology in the public domain in 1989, allowing anyone to use it freely."
+    }
+  ],
+  "score": 10.0
+}

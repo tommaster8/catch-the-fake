@@ -1,0 +1,24 @@
+{
+  "claims": [
+    {
+      "claim": "Its shore is the lowest land elevation on Earth, at about 330 meters below sea level.",
+      "correction": "Its shore is the lowest land elevation on Earth, at about 430 meters below sea level."
+    },
+    {
+      "claim": "The Sea of Galilee, farther north, lies lower than the Dead Sea, at about 210 meters below sea level.",
+      "correction": "The Sea of Galilee, farther north, lies higher than the Dead Sea, at about 210 meters below sea level."
+    },
+    {
+      "claim": "Because water leaves only by evaporation, the lake has no outlet.",
+      "correction": "Because the lake has no outlet, water leaves only by evaporation."
+    },
+    {
+      "claim": "Masada, an ancient fortress, overlooks the eastern shore.",
+      "correction": "Masada, an ancient fortress, overlooks the western shore."
+    },
+    {
+      "claim": "According to the Vienna Institute of Rift Hydrology, the Dead Sea level has been dropping by roughly one meter per year in recent decades.",
+      "correction": "According to the Israeli Geological Survey, the Dead Sea level has been dropping by roughly one meter per year in recent decades."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "claims": [
+    {
+      "claim": "Hermann Rorschach published his pioneering studies of forgetting in 1885.",
+      "correction": "Hermann Ebbinghaus published his pioneering studies of forgetting in 1885."
+    },
+    {
+      "claim": "George Miller argued in 1956 that short-term memory holds about twelve items, plus or minus two.",
+      "correction": "George Miller argued in 1956 that short-term memory holds about seven items, plus or minus two."
+    },
+    {
+      "claim": "However, he could not learn new motor skills, which shows that procedural memory relies on different brain systems.",
+      "correction": "However, he could still learn new motor skills, which shows that procedural memory relies on different brain systems."
+    }
+  ]
+}

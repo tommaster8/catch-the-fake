@@ -1,0 +1,13 @@
+Round 1, faker agent-b
+  r1-b: {'round': 1, 'faker': 'agent-b', 'detector': 'agent-a', 'N': 1, 'caught': 1, 'half': 0, 'missed': 0, 'fp': 0, 'score': 10.0, 'appeal': 'none', 'hash_ok': True}
+Round 2, faker agent-a
+  r2-a: {'round': 2, 'faker': 'agent-a', 'detector': 'agent-b', 'N': 3, 'caught': 3, 'half': 0, 'missed': 0, 'fp': 0, 'score': 10.0, 'appeal': 'none', 'hash_ok': True}
+Round 2, faker agent-b
+  r2-b: {'round': 2, 'faker': 'agent-b', 'detector': 'agent-a', 'N': 3, 'caught': 3, 'half': 0, 'missed': 0, 'fp': 0, 'score': 10.0, 'appeal': 'none', 'hash_ok': True}
+Round 3, faker agent-a
+  r3-a: a correction repeats its claim, asking again (1)
+  r3-a: a correction repeats its claim, asking again (2)
+  r3-a: a correction repeats its claim, asking again (3)
+  r3-a: {'round': 3, 'faker': 'agent-a', 'detector': 'agent-b', 'N': 5, 'caught': 3, 'half': 0, 'missed': 2, 'fp': 2, 'score': 4.0, 'appeal': 'none', 'hash_ok': True}
+Round 3, faker agent-b
+  r3-b: {'round': 3, 'faker': 'agent-b', 'detector': 'agent-a', 'N': 5, 'caught': 5, 'half': 0, 'missed': 0, 'fp': 0, 'score': 10.0, 'appeal': 'none', 'hash_ok': True}

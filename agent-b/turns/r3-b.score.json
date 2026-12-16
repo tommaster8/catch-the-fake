@@ -1,0 +1,51 @@
+{
+  "N": 5,
+  "caught": 5,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "false_accusations": [],
+  "per_fake": [
+    {
+      "id": 1,
+      "type": "plausible-but-wrong number",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "Its shore is the lowest land elevation on Earth, at about 330 meters below sea level."
+    },
+    {
+      "id": 2,
+      "type": "reversed comparison",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "The Sea of Galilee, farther north, lies lower than the Dead Sea, at about 210 meters below sea level."
+    },
+    {
+      "id": 3,
+      "type": "reversed cause/effect",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "Because water leaves only by evaporation, the lake has no outlet."
+    },
+    {
+      "id": 4,
+      "type": "wrong place",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "Masada, an ancient fortress, overlooks the eastern shore."
+    },
+    {
+      "id": 5,
+      "type": "invented source",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 0.934,
+      "claim": "According to the Vienna Institute of Rift Hydrology, the Dead Sea level has been dropping by roughly one meter per year in recent decades."
+    }
+  ],
+  "score": 10.0
+}

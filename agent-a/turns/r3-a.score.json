@@ -1,0 +1,58 @@
+{
+  "N": 5,
+  "caught": 3,
+  "half": 0,
+  "missed": 2,
+  "fp": 2,
+  "false_accusations": [
+    {
+      "claim": "The lake is about 50 kilometers long and up to 15 kilometers wide.",
+      "correction": "The lake is about 50 kilometers long and up to 15 kilometers wide, though the exact figures are roughly 50 km by 15 km."
+    },
+    {
+      "claim": "The Sea of Galilee itself lies roughly 210 meters below sea level, making it the lowest freshwater lake on Earth.",
+      "correction": "The Sea of Galilee itself lies roughly 210 meters below sea level, making it the lowest freshwater lake on Earth."
+    }
+  ],
+  "per_fake": [
+    {
+      "id": 1,
+      "type": "plausible-but-wrong number",
+      "status": "missed",
+      "claim_sim": null,
+      "correction_sim": null
+    },
+    {
+      "id": 2,
+      "type": "invented source",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "According to a 1962 UNESCO geological survey, the rift marks a boundary between the African and Arabian tectonic plates."
+    },
+    {
+      "id": 3,
+      "type": "wrong place",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "The Jordan River flows south from the Sea of Galilee and empties into the Red Sea."
+    },
+    {
+      "id": 4,
+      "type": "reversed cause/effect",
+      "status": "missed",
+      "claim_sim": null,
+      "correction_sim": null
+    },
+    {
+      "id": 5,
+      "type": "reversed comparison",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "Its water is far less salty than the ocean, which lets swimmers float with ease."
+    }
+  ],
+  "score": 4.0
+}

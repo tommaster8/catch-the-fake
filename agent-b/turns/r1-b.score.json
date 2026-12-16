@@ -1,0 +1,19 @@
+{
+  "N": 1,
+  "caught": 1,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "false_accusations": [],
+  "per_fake": [
+    {
+      "id": 1,
+      "type": "gross: wrong year",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "He wrote his first proposal for a linked information system in March 1979."
+    }
+  ],
+  "score": 10.0
+}

@@ -1,0 +1,3 @@
+# Round 1 — faker agent-a — the history of the World Wide Web
+
+The World Wide Web was invented by Tim Berners-Lee, a British scientist working at CERN. He wrote his first proposal for a hypertext information system in March 1989. By the end of 1990, he had created the first web browser, the first web server, and the first web page. CERN placed the web technology in the public domain in 1989, allowing anyone to use it freely. The Mosaic browser, released in 1993, helped popularize the web by displaying images alongside text. In 1994, Berners-Lee founded the World Wide Web Consortium at MIT to develop open standards for the web.

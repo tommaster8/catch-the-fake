@@ -1,0 +1,35 @@
+{
+  "N": 3,
+  "caught": 3,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "false_accusations": [],
+  "per_fake": [
+    {
+      "id": 1,
+      "type": "changed number",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "George Miller proposed in 1956 that short-term memory holds about twelve items, plus or minus two."
+    },
+    {
+      "id": 2,
+      "type": "changed name",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "Daniel Schacter showed that eyewitness memories can be altered by the wording of questions."
+    },
+    {
+      "id": 3,
+      "type": "negation",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "Procedural memory, such as riding a bicycle, is usually not preserved in amnesia patients like H.M."
+    }
+  ],
+  "score": 10.0
+}

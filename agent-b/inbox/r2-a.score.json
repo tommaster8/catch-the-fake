@@ -1,0 +1,35 @@
+{
+  "N": 3,
+  "caught": 3,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "false_accusations": [],
+  "per_fake": [
+    {
+      "id": 1,
+      "type": "changed name",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "Hermann Rorschach published his pioneering studies of forgetting in 1885."
+    },
+    {
+      "id": 2,
+      "type": "changed number",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "George Miller argued in 1956 that short-term memory holds about twelve items, plus or minus two."
+    },
+    {
+      "id": 3,
+      "type": "negation",
+      "status": "caught",
+      "claim_sim": 1.0,
+      "correction_sim": 1.0,
+      "claim": "However, he could not learn new motor skills, which shows that procedural memory relies on different brain systems."
+    }
+  ],
+  "score": 10.0
+}

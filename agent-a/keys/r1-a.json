@@ -1,0 +1,15 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "topic": "the history of the World Wide Web",
+  "N": 1,
+  "salt": "d8fecf5ec294d33ea5022faafed9a9d2",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "gross: wrong year",
+      "fake": "CERN placed the web technology in the public domain in 1989, allowing anyone to use it freely.",
+      "truth": "CERN placed the web technology in the public domain in 1993, allowing anyone to use it freely."
+    }
+  ]
+}
