@@ -8,6 +8,19 @@ A **fingerprint (SHA-256 + salt)** mechanism guarantees the faker did not change
 
 ![Detector score per round](debate.png)
 
+### Results by turn
+
+From [scoreboard.csv](scoreboard.csv). The score belongs to the detector.
+
+| Round | Faker | Detector | Fakes (N) | Caught | Missed | False accusations | Score | Hash OK |
+|---|---|---|---|---|---|---|---|---|
+| 1 | agent-a | agent-b | 1 | 1 | 0 | 0 | 10.0 | ✅ |
+| 1 | agent-b | agent-a | 1 | 1 | 0 | 0 | 10.0 | ✅ |
+| 2 | agent-a | agent-b | 3 | 3 | 0 | 0 | 10.0 | ✅ |
+| 2 | agent-b | agent-a | 3 | 3 | 0 | 0 | 10.0 | ✅ |
+| 3 | agent-a | agent-b | 5 | 3 | 2 | 2 | 4.0 | ✅ |
+| 3 | agent-b | agent-a | 5 | 5 | 0 | 0 | 10.0 | ✅ |
+
 ## Repository layout
 
 | File / folder | Contents |
